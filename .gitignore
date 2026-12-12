@@ -1,0 +1,10 @@
+node_modules/
+playwright-report/
+test-results/
+blob-report/
+playwright/.cache/
+.auth/
+*.log
+*.stackdump
+.DS_Store
+Thumbs.db
